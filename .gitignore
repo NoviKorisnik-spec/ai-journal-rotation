@@ -1,0 +1,17 @@
+# .gitignore za ai-journal-rotation - bez isključivanja (svi fajlovi se mogu commitovati)
+
+# Ispod su standardni fajlovi koje možda ne želite da commitujete ručno:
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Sigurnosne kopije (opciono - možete ručno birati šta da commitujete)
+backups/*.bak
+backups/*.txt
+
+# Privremeni fajlovi
+*.tmp
+*.swp
+*.swo
+*~
